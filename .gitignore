@@ -1,0 +1,113 @@
+# ==================== Node.js ====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ==================== Arquivos Temporários ====================
+temp/
+*.tmp
+*.temp
+*.log
+
+# ==================== Certificados SSL ====================
+cert.pem
+key.pem
+*.pem
+*.crt
+*.key
+
+# ==================== Variáveis de Ambiente ====================
+.env
+.env.local
+.env.*.local
+
+# ==================== Banco de Dados ====================
+*.sql
+*.sqlite
+*.db
+backup_*.sql
+
+# ==================== Sistema Operacional ====================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ==================== IDEs e Editores ====================
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains (WebStorm, IntelliJ)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# ==================== QR Codes Temporários ====================
+qrcode_*.png
+*.qrcode.png
+
+# ==================== Notas Temporárias ====================
+nota_*.txt
+*.nota.txt
+
+# ==================== Arquivos de Backup ====================
+*.bak
+*.backup
+*.old
+*_backup.*
+
+# ==================== Arquivos de Build ====================
+dist/
+build/
+out/
+*.min.js
+*.min.css
+
+# ==================== Documentação Gerada ====================
+docs/_build/
+coverage/
+.nyc_output/
+
+# ==================== Arquivos Específicos do Sistema ====================
+# Dados sensíveis
+*.private
+*.secret
+config/production.js
+
+# ==================== Outros ====================
+*.pid
+*.seed
+*.pid.lock
+.npm
+.eslintcache
+.node_repl_history
+*.tgz
+.yarn-integrity
